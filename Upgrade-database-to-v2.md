@@ -1,10 +1,10 @@
 If you are upgrading to v2.0.0 and wish to keep your database, there are some manual steps required. I have created a script which should properly preare your data, but it might not be perfect. This project is fairly small, so if anyone is having issues, feel free to message me. 
 
-I created this guide from the perspective of Windows, but it should work on any OS. Just translate words like folder to directory, and Powershell to terminal and so on.
+I created this guide from the perspective of Windows, but it should work on any OS. Just translate words in the guide like folder to directory, and Powershell to terminal and so on. Some contextual changes are also required, like binary files on Windows having `.exe`, but on Linux having nothing...
 
 ## Export your current database to a `.sql` file. 
 
-I use PHPMyAdmin as a front-end manager of my database, so this is fairly easy for me. I go the the database within PHPMyAdmin -> `Export` -> `Type: Quick export` -> `Format: SQL` -> `Export`. This should give you a `.sql` file. 
+I use PHPMyAdmin as a front-end manager of my database, so this is fairly easy for me. I go to the database within PHPMyAdmin -> `Export` -> `Type: Quick export` -> `Format: SQL` -> `Export`. This should give you a `.sql` file. 
 
 This is the data we will migrate.
 
@@ -12,7 +12,7 @@ This is the data we will migrate.
 
 We will use Pønskelisten v2.0.0 to upgrade the file we created earlier. It is not ideal to use Docker to do this, so I would download a release just to do this.
 
-I downloaded the `windows-amd64` release from the [release](https://github.com/aunefyren/poenskelisten/releases/tag/v2.0.0).
+I downloaded the `windows-amd64` zip from the [release](https://github.com/aunefyren/poenskelisten/releases/tag/v2.0.0).
 
 - Open the `.zip` of the release and place it into a folder of your choosing.
 - Within that folder containing your new files, create an additional folder named `files`.
