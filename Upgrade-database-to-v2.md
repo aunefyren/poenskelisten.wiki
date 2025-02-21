@@ -1,3 +1,6 @@
+> [!WARNING]  
+> The option to do this was removed after version v2.0.9
+
 If you are upgrading to v2.0.0 and wish to keep your database, there are some manual steps required. I have created a script which should properly preare your data, but it might not be perfect. This project is fairly small, so if anyone is having issues, feel free to message me. 
 
 I created this guide from the perspective of Windows, but it should work on any OS. Just translate words in the guide like folder to directory, and Powershell to terminal and so on. Some contextual changes are also required, like binary files on Windows having `.exe`, but on Linux having nothing...
